@@ -12,6 +12,7 @@
 Building with code, thinking in systems, exploring where AI meets defense tech.
 
 <a href="https://www.linkedin.com/in/contactuttamraj"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white" /></a>
+<a href="https://YOUR-PORTFOLIO-URL.com"><img src="https://img.shields.io/badge/Portfolio-0A66C2?style=flat-square&logo=googlechrome&logoColor=white" /></a>
 <a href="https://x.com/maiuttamhoon"><img src="https://img.shields.io/badge/X-000000?style=flat-square&logo=x&logoColor=white" /></a>
 <a href="https://dev.to/codexuttam"><img src="https://img.shields.io/badge/Dev.to-0A0A0A?style=flat-square&logo=dev.to&logoColor=white" /></a>
 <a href="https://bento.me/uttamrajsingh"><img src="https://img.shields.io/badge/Bento-7C3AED?style=flat-square&logo=bento&logoColor=white" /></a>
